@@ -1,0 +1,12 @@
+C:\Users\arunk\source\repos\NXOpen Getting started Guide Practice\PositionsVectorsPoints\SourceCode\bin\Debug\PositionsVectorsPoints.dll
+C:\Users\arunk\source\repos\NXOpen Getting started Guide Practice\PositionsVectorsPoints\SourceCode\bin\Debug\PositionsVectorsPoints.pdb
+C:\Users\arunk\source\repos\NXOpen Getting started Guide Practice\PositionsVectorsPoints\SourceCode\bin\Debug\NXOpen.xml
+C:\Users\arunk\source\repos\NXOpen Getting started Guide Practice\PositionsVectorsPoints\SourceCode\bin\Debug\NXOpen.Guide.xml
+C:\Users\arunk\source\repos\NXOpen Getting started Guide Practice\PositionsVectorsPoints\SourceCode\bin\Debug\NXOpen.UF.xml
+C:\Users\arunk\source\repos\NXOpen Getting started Guide Practice\PositionsVectorsPoints\SourceCode\bin\Debug\NXOpen.Utilities.xml
+C:\Users\arunk\source\repos\NXOpen Getting started Guide Practice\PositionsVectorsPoints\SourceCode\bin\Debug\NXOpenUI.xml
+C:\Users\arunk\source\repos\NXOpen Getting started Guide Practice\PositionsVectorsPoints\SourceCode\obj\Debug\PositionsVectorsPoints.csproj.AssemblyReference.cache
+C:\Users\arunk\source\repos\NXOpen Getting started Guide Practice\PositionsVectorsPoints\SourceCode\obj\Debug\PositionsVectorsPoints.csproj.CoreCompileInputs.cache
+C:\Users\arunk\source\repos\NXOpen Getting started Guide Practice\PositionsVectorsPoints\SourceCode\obj\Debug\Position.14D1D4BE.Up2Date
+C:\Users\arunk\source\repos\NXOpen Getting started Guide Practice\PositionsVectorsPoints\SourceCode\obj\Debug\PositionsVectorsPoints.dll
+C:\Users\arunk\source\repos\NXOpen Getting started Guide Practice\PositionsVectorsPoints\SourceCode\obj\Debug\PositionsVectorsPoints.pdb
